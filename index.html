@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f172a">
+<title>مشغّل أدوات الذكاء الاصطناعي</title>
+<style>
+:root{--bg:#0f172a;--cd:#1e293b;--bd:#334155;--tx:#f1f5f9;--mu:#94a3b8;--ac:#38bdf8;--ok:#22c55e;--wa:#f59e0b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,Tahoma,"Noto Sans Arabic",sans-serif;line-height:1.6;padding:16px;max-width:720px;margin:auto}
+h1{font-size:22px;margin:8px 0}.lead{background:linear-gradient(135deg,#0ea5e9,#6366f1);border-radius:16px;padding:14px;margin:10px 0}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:14px;margin:12px 0}.card h2{margin:0 0 4px;font-size:18px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;border:1px solid;margin-inline-end:4px}.ok{color:var(--ok)}.wa{color:var(--wa)}.ac{color:var(--ac)}
+p{margin:6px 0;color:#cbd5e1}.s{font-size:13px;color:var(--mu)}
+a.b,button{display:inline-block;background:var(--ac);color:#06283d;border:0;border-radius:12px;padding:11px 14px;font:inherit;font-weight:700;text-decoration:none;margin:6px 0;margin-inline-end:6px;cursor:pointer}
+.g{background:#334155!important;color:var(--tx)!important}
+input,select,textarea{width:100%;background:#0b1220;color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:10px;font:inherit;font-size:16px;margin:4px 0}
+textarea{min-height:110px;direction:auto}.cmd{direction:ltr;text-align:left;background:#0b1220;border-radius:10px;padding:8px 10px;font-family:monospace;font-size:13px;white-space:pre-wrap;word-break:break-all;margin:6px 0}
+label{font-size:14px;color:#cbd5e1}
+</style></head><body>
+<h1>🚀 مشغّل أدوات الذكاء الاصطناعي</h1>
+<div class="lead">خمسة مشاريع مفتوحة المصدر من GitHub. هذي الصفحة تجهّز لك أمر التثبيت وتكتب لك الطلب الجاهز لكل أداة. الأدوات نفسها تشتغل على جهازك (ما تشتغل داخل المتصفح)، والصفحة تفتح لك الطريق.</div>
+
+<div class="card"><h2>1) AutoClip</h2>
+<span class="tag ok">تم التحقق</span><span class="tag ac">MIT</span><span class="tag ac">22 ألف نجمة</span>
+<p>يقص الفيديو الطويل لمقاطع قصيرة عمودية مع ترجمة وغلاف ونص نشر. بديل مجاني لـ OpusClip. يشتغل على جهازك.</p>
+<p class="s">التشغيل: حمّل برنامج سطح المكتب لويندوز أو ماك (Apple Silicon) من صفحة Releases وثبّته. لا يوجد نسخة أندرويد/آيفون مذكورة.</p>
+<a class="b" href="https://github.com/zhouxiaoka/autoclip/releases/latest">حمّل البرنامج</a><a class="b g" href="https://github.com/zhouxiaoka/autoclip">المستودع</a></div>
+
+<div class="card"><h2>2) Last30Days</h2>
+<span class="tag ok">تم التحقق</span><span class="tag ac">MIT</span><span class="tag ac">81 ألف نجمة</span>
+<p>مهارة وكيل تبحث في أي موضوع عبر Reddit وX وYouTube وTikTok وغيرها آخر 30 يوم وتلخّص ما يقوله الناس.</p>
+<div class="cmd" id="c2">npx skills add mvanhorn/last30days-skill -g</div><button onclick="cp('c2')">انسخ أمر التثبيت</button>
+<label>موضوع البحث</label><input id="t2" value="أفضل أدوات الذكاء الاصطناعي لصناعة الفيديو">
+<button onclick="g2()">اكتب لي الطلب</button><div class="cmd" id="o2" style="display:none"></div><button class="g" onclick="cp('o2')">انسخ الطلب</button>
+<a class="b g" href="https://github.com/mvanhorn/last30days-skill">المستودع</a></div>
+
+<div class="card"><h2>3) Hallmark</h2>
+<span class="tag ok">تم التحقق</span><span class="tag ac">MIT</span><span class="tag ac">67 ألف نجمة</span>
+<p>مهارة تصميم لـ Claude Code وCursor وCodex تخلّي صفحات الويب تبدو مصممة باحتراف وليست «شكل ذكاء اصطناعي».</p>
+<div class="cmd" id="c3">npx skills add nutlope/hallmark -g</div><button onclick="cp('c3')">انسخ أمر التثبيت</button>
+<label>نوع الصفحة</label><select id="k3"><option>صفحة هبوط لقناة يوتيوب</option><option>موقع شركة كهرباء</option><option>صفحة منتج</option><option>معرض أعمال</option></select>
+<label>الاسم</label><input id="n3" value="خطوة تك">
+<button onclick="g3()">اكتب لي الطلب</button><div class="cmd" id="o3" style="display:none"></div><button class="g" onclick="cp('o3')">انسخ الطلب</button>
+<a class="b g" href="https://github.com/Nutlope/hallmark">المستودع</a></div>
+
+<div class="card"><h2>4) Anthropic Skills</h2>
+<span class="tag ok">تم التحقق</span><span class="tag ac">Apache-2.0 (حسب README)</span><span class="tag ac">205 ألف نجمة</span>
+<p>المكتبة الرسمية من Anthropic لمهارات الوكلاء (Skills): مجلدات فيها SKILL.md تعلّم Claude مهام محددة مثل ملفات Word وPDF وPowerPoint.</p>
+<p class="s">التشغيل: تتصفح المجلدات وتنسخ المهارة التي تحتاجها. أمر التثبيت لم أتحقق منه اليوم، راجع README.</p>
+<a class="b" href="https://github.com/anthropics/skills">تصفح المهارات</a></div>
+
+<div class="card"><h2>5) Nod من n8n</h2>
+<span class="tag ok">تم التحقق</span><span class="tag ac">Apache-2.0</span><span class="tag ac">7 آلاف نجمة</span><span class="tag wa">معاينة بحثية</span>
+<p>وكيل شخصي مفتوح المصدر بكمبيوتر خاص به: يتابع الفواتير ويجهّز الاجتماعات ويستأذنك قبل التنفيذ. يعمل على جهازك.</p>
+<p class="s">يحتاج Node.js 24.21+ وpnpm وDocker على ماك أو لينكس. مو للمبتدئين.</p>
+<div class="cmd" id="c5">git clone https://github.com/n8n-io/nod.git
+cd nod
+corepack enable
+pnpm start</div><button onclick="cp('c5')">انسخ الأوامر</button>
+<a class="b g" href="https://nod.n8n.io/">الموقع</a><a class="b g" href="https://github.com/n8n-io/nod">المستودع</a></div>
+
+<p class="s">الأرقام من GitHub بتاريخ 6 ديسمبر 2026. كل المشاريع لأصحابها، وهذه الصفحة تربط بها فقط. مصدر الفكرة: منشور Infology Channel.</p>
+<script>
+const $=i=>document.getElementById(i);
+function cp(i){const t=$(i).innerText;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(()=>{const r=document.createRange();r.selectNode($(i));getSelection().removeAllRanges();getSelection().addRange(r)})}
+function g2(){const o=$('o2');o.style.display='block';o.textContent='/last30days '+$('t2').value+'\n\n(أو اكتب للوكيل: ابحث في last30days عن "'+$('t2').value+'" واعطني أهم 5 نقاط مع المصادر وأفكار محتوى بالعربي)'}
+function g3(){const o=$('o3');o.style.display='block';o.textContent='استخدم مهارة hallmark لتصميم '+$('k3').value+' باسم "'+$('n3').value+'". الصفحة بالعربي واتجاه RTL، ألوان هادئة، بدون تصميم عام مكرر. اسألني عن صوري وأرقامي الحقيقية قبل ما تبدأ.'}
+</script></body></html>
